@@ -23,7 +23,7 @@
         * Service - Binds UI components with actual board objects
         * UI - Interface that allows a game to be played
         * Utils - Any utility classes
-        * Web - Deploy UI to web endpoint <br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/high-level-design.png)
+        * Web - Deploy UI to web endpoint <br><br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/high-level-design.png)
 
     * Board Objects design
         * Define the various board components:
@@ -31,14 +31,14 @@
             * Pit
             * Kalaha
             * Player
-        * Define object relationships <br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/object-relationship.png)
+        * Define object relationships <br><br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/object-relationship.png)
     
     * UI Object design <br>
     *To keep the UI classes clean and modular the UI was split into custom UI components. Each custom component was created using the builder design pattern: Creating complex objects consisting out of simple UI objects using a step-by-step approach:<br> **init**, **layout**, **setClickerListeners**, **createComponent*** <br><br> Custom Components:
         * Logo Panel
         * Board Panel
         * Player Registration Popup Window
-        * Settings Panel
+        * Settings Panel <br><br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/UI-layout.png)
 
 ## Implementation
 *Set a hard deadline of 7 days to complete development on this project, after which only refinements were made*
@@ -78,7 +78,7 @@ Github was used as an online repository, providing safe storage and version cont
         * Main UI component `KalahaUI`
     * Ensured the Web application is still launched correctly without any exceptions
     * Ensured the Web application is available on http://localhost:8080/kalaha
-    * Ensured that all components are rendered correctly and looks appealing <br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/UI-layout.png)
+    * Ensured that all components are rendered correctly and looks appealing
 * Implemented `kalaha-service`
     * Bound all `kalaha-ui` components with their corresponding `Kalaha-model` components
     * Added Unit tests to ensure components function as expected
