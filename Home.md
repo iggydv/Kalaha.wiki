@@ -78,8 +78,7 @@ Github was used as an online repository, providing safe storage and version cont
         * Main UI component `KalahaUI`
     * Ensured the Web application is still launched correctly without any exceptions
     * Ensured the Web application is available on http://localhost:8080/kalaha
-    * Ensured that all components are rendered correctly and looks appealing
-    * ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/UI-layout.png)
+    * Ensured that all components are rendered correctly and looks appealing <br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/UI-layout.png)
 * Implemented `kalaha-service`
     * Bound all `kalaha-ui` components with their corresponding `Kalaha-model` components
     * Added Unit tests to ensure components function as expected
