@@ -23,7 +23,7 @@
         * Service - Binds UI components with actual board objects
         * UI - Interface that allows a game to be played
         * Utils - Any utility classes
-        * Web - Deploy UI to web endpoint
+        * Web - Deploy UI to web endpoint <br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/high-level-design.png)
 
     * Board Objects design
         * Define the various board components:
@@ -31,7 +31,7 @@
             * Pit
             * Kalaha
             * Player
-        * Define object relationships
+        * Define object relationships <br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/object-relationship.png)
     
     * UI Object design <br>
     *To keep the UI classes clean and modular the UI was split into custom UI components. Each custom component was created using the builder design pattern: Creating complex objects consisting out of simple UI objects using a step-by-step approach:<br> **init**, **layout**, **setClickerListeners**, **createComponent*** <br><br> Custom Components:
