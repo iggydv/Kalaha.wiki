@@ -32,7 +32,7 @@ Vaadin was used as a web-application framework that allowed me to easily create 
     * Player
 * Define object relationships <br><br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/object-relationship.png)
     
-### UI Object design 
+### UI Objects design 
 *To keep the UI classes clean and modular the UI was split into custom UI components. Each custom component was created using the builder design pattern: Creating complex objects consisting out of simple UI objects using a step-by-step approach* <br><br>
 **Custom Components**:
 * Logo Panel
