@@ -95,7 +95,7 @@ Github was used as an online repository, providing safe storage and version cont
     * Pushed the `Docker image` to `dockerhub` for easy access
 * Added User documentation
 
-# Project structure
+# Project structure & API specification
 *The purpose of this section is to give a small description of each module present in the Kalaha project* <br><br>
 ## Kalaha-model
 The `Kalaha-model` module provides the fundamental building blocks of the Kalaha board game.<br>The module consists of the following classes:<br> `Board`, `Kalaha`, `Pit`, `Player`
