@@ -14,7 +14,7 @@
 *The purpose of this section is to give a bit of insight into the design process that was followed to plan the structural design and execution of the Kalaha project.* <br><br>
 <sup>Time-to-completion: 2 days</sup>
 
-## Choosing frameworks <a name="frameworks"></a>
+## Choosen frameworks <a name="frameworks"></a>
 ### Spring-boot:
 Spring-boot was used to reduce development, testing and integration time. Spring-boot provides most of the boilerplate code and tedious project configurations which allowed me to focus on the task at hand, instead of spending a lot of time configuring my project. Spring also provides a embedded HTTP server, tomcat. Another big advantage of Spring is that it easily integrates with Maven and Vaadin.
     <br><br>
