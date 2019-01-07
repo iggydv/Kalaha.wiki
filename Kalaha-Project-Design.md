@@ -3,7 +3,7 @@
 
 * **Choosing frameworks**
     * **Spring-boot**: <br><br>
-    Spring-boot was used to reduce development, testing and integration time. Spring-boot provides most of the boilerplate code and tedious project configurations which allowed me to focus on the task at hand, instead of spending a lot of time configuring my project. Spring also provides a embedded HTTP server, tomcat. Another big advantage of Spring is that it easily integrates with Maven and Vaadin.
+    Spring-boot was used to reduce development, testing and integration time. Spring-boot provides most of the boilerplate code and tedious project configurations which allowed me to focus on the task at hand, instead of spending a lot of time configuring my project. Spring also provides a embedded HTTP server, tomcat. Another big advantage of Spring is that it easily integrates with Maven and Vaadin. ****
     <br><br>
     * **Maven**: <br><br>
     Maven was used as a project management tool, to simplify dependency management, testing my application and creating the necessary JAR files 
