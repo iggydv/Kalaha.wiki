@@ -24,7 +24,7 @@ Maven was used as a project management tool, to simplify dependency management, 
 **Alternative**: Gradle
 <br><br>
 ### Vaadin:
-Vaadin was used as a web-application framework that allowed me to easily create beautiful UI components, written in java code, runs on the JVM and rendered in HTML. Vaadin also automates all communication between the browser and the server, which saves a lot of boilerplate code.
+Vaadin was used as a web-application framework that allowed me to easily create beautiful UI components, written in java code, runs on the JVM and rendered in HTML. Vaadin also automates all communication between the browser and the server, which saves time and reduces boilerplate code.
 <br><br>
 **Alternative**: Blade
 <br><br>
