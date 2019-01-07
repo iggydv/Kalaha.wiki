@@ -1,8 +1,20 @@
-# Planning & Design
+# Table of Contents
+1. [Planning & Design](#design)
+    <br> a. [Chosen frameworks](#frameworks)
+    <br> b. [High level project design](#project-design)
+2. [Implementation](#implementation)
+    <br> a. [Implemtation steps](#steps)
+3. [Project structure & API specification](#api)
+    <br> a. [Kalaha-model](#model)
+    <br> b. [kalaha-service](#service)
+    <br> c. [Kalaha-ui](#ui)
+    <br> d. [kalaha-utils](#utils)
+    <br> e. [kalaha-web](#web)
+# Planning & Design <a name="design"></a>
 *The purpose of this section is to give a bit of insight into the design process that was followed to plan the structural design and execution of the Kalaha project.* <br><br>
 <sup>Time-to-completion: 2 days</sup>
 
-## Chosen frameworks
+## Choosing frameworks <a name="frameworks"></a>
 ### Spring-boot:
 Spring-boot was used to reduce development, testing and integration time. Spring-boot provides most of the boilerplate code and tedious project configurations which allowed me to focus on the task at hand, instead of spending a lot of time configuring my project. Spring also provides a embedded HTTP server, tomcat. Another big advantage of Spring is that it easily integrates with Maven and Vaadin.
     <br><br>
@@ -12,11 +24,11 @@ Maven was used as a project management tool, to simplify dependency management, 
 **Alternative**: Gradle
 <br><br>
 ### Vaadin:
-Vaadin was used as a web-application framework that allowed me to easily create beautiful UI components, written in java code, runs on the JVM and rendered in HTML. Vaadin also automates all communication between the browser and the server, which saves a lot of time and reduces boilerplate code.
+Vaadin was used as a web-application framework that allowed me to easily create beautiful UI components, written in java code, runs on the JVM and rendered in HTML. Vaadin also automates all communication between the browser and the server, which saves a lot of boilerplate code.
 <br><br>
 **Alternative**: Blade
 <br><br>
-## High level project design
+## High level project design <a name="project-design"></a>
 ### Design Project structure:
 * Kalaha Board Objects - Lower level board objects
 * Kalaha Board Service - Binds UI components with actual board objects
@@ -40,11 +52,11 @@ Vaadin was used as a web-application framework that allowed me to easily create 
 * Player Registration Popup Window
 * Settings Panel <br><br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/UI-layout.png)
 
-# Implementation
+# Implementation <a name="implementation"></a>
 *The purpose of this section is to give a bit of insight into the development process of the Kalaha project.* <br><br>
 <sup>Time-to-completion: 7 days</sup>
 
-## Implemtation steps
+## Implemtation steps <a name="steps"></a>
 * Set up **Git** repository <br>
 Github was used as an online repository, providing safe storage and version control for this project
 * Defined skeleton project structure
@@ -68,7 +80,7 @@ Github was used as an online repository, providing safe storage and version cont
     * **Test Driven Development** *(TDD)* was used to define object functionality & relationships
     * Defined all unit tests
     * All tests failed on first execution as expected
-    * Implemented functions within each class
+    * Implemented functions within 
     * All tests passed successfully
 * Implemented `kalaha-ui` components
     * Using the builder pattern components were created with a step-by-step approach:<br> **init**, **layout**, **setClickerListeners**, **createComponent***
@@ -95,9 +107,9 @@ Github was used as an online repository, providing safe storage and version cont
     * Pushed the `Docker image` to `dockerhub` for easy access
 * Added User documentation
 
-# Project structure & API specification
-*The purpose of this section is to give a small description of each module in the Kalaha project.* <br><br>
-## Kalaha-model
+# Project structure & API specification <a name="api"></a>
+*The purpose of this section is to give a small description of each module present in the Kalaha project.* <br><br>
+## Kalaha-model <a name="model"></a>
 The `Kalaha-model` module provides the fundamental building blocks of the Kalaha board game.<br>The module consists of the following classes:<br> `Board`, `Kalaha`, `Pit`, `Player`
 #### Board
 A typical kalaha Board consists of 12 Pits & 72 stones, each side of the board has 1 Kalaha and 6 pits, which is filled with 6 stones each. Each Player may only pick up stones from its own pits and add stones to
@@ -194,7 +206,7 @@ its own kalaha.
 </details>
 
 #### Pit
-A Board Object consists of multiple Pit objects, which are editable by the Player associated with that side.
+A Board Object consists of multiple Pit objects, which are editable by the Player associated with that side
 <details><summary>List of Pit functions</summary>
 <p>
 
@@ -227,11 +239,11 @@ A Board Object consists of multiple Pit objects, which are editable by the Playe
 </details>
 
 #### Kalaha
-A Special type of pit element that does not allow for it's contents to be emptied. Initialized with no stones.<br>
+A Special type of pit element that does not allow for it's contents to be emptied. Initialized with no stones<br>
 Extends the **Pit** class 
 
 #### Player
-Each user is assigned a player name at the start of the game, which is used to keep track of the amount of stones a certain player has in their kalaha.
+Each user is assigned a player name at the start of the game, which is used to keep track of the amount of stones a certain player has in their kalaha
 <details><summary>List of Player functions</summary>
 <p>
 
@@ -262,7 +274,7 @@ Each user is assigned a player name at the start of the game, which is used to k
 </p>
 </details>
 
-## kalaha-service
+## kalaha-service <a name="service"></a>
 The `Kalaha-service` module acts as a binding agent between the UI and functional game objects that provides the UI with game logic.<br>The module consists of the following classes:<br> `BoardService`, `BoardRestService`
 #### BoardService
 Acts as a link between the Kalaha Board objects and the Kalaha Web Application's UI.
@@ -426,7 +438,7 @@ This REST API consists of a single REST endpoint, that reads from the help.txt f
 </p>
 </details>
 
-## Kalaha-ui
+## Kalaha-ui <a name="ui"></a>
 The `Kalaha-ui` module provides all functional and non-functional vaadin UI components.<br>The module consists of the following classes:<br> `KalahaBoardLayoutFactory`, `KalahaLogoLayoutFactory`, `KalahaRegisterPlayerLayoutFactory`, `KalahaSettingsLayoutFactory`, `KalahaUI`
 
 #### KalahaBoardLayoutFactory
@@ -666,10 +678,10 @@ Main UI component.
 </p>
 </details>
 
-## kalaha-utils
+## kalaha-utils <a name="utils"></a>
 The `Kalaha-utils` module provides general utilities to the other modules in the project.<br>The module currently consists of the following classes:<br> `BoardStringUtils`
 #### BoardStringUtils
-String Enums for UI components, to be altered if language requirements change<br>
+String Enums for UI components, to be altered if language requirements change.<br>
 <details><summary>List of BoardStringUtils enums</summary>
 <p>
 
@@ -691,12 +703,12 @@ String Enums for UI components, to be altered if language requirements change<br
 </details>
 
     
-## kalaha-web
+## kalaha-web <a name="web"></a>
 The `Kalaha-web` module generates the kalaha web-application that exposes the UI on http://localhost:8080/kalaha<br>
 The module consists of the following classes:<br> 
 `KalahaWebApplication`, `KalahaWebApplicationRestResource`
 #### KalahaWebApplication
-Creates a the kalaha Web application at http://localhost:8080
+Creates a the kalaha Web application at http://localhost:8080/kalaha
 <details><summary>List of KalahaWebApplicationRestResource fuctions</summary>
 <p>
 
@@ -724,5 +736,5 @@ Rest API for Web Application related tasks.
     ```
 </p>
 </details>
-<br>
+
 ### Author: Ignatius de Villiers
