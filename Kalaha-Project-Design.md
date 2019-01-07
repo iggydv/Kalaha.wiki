@@ -3,42 +3,42 @@
 <sup>Time-to-completion: 2 days</sup>
 
 ## Choosing frameworks
-* **Spring-boot**: <br><br>
-    Spring-boot was used to reduce development, testing and integration time. Spring-boot provides most of the boilerplate code and tedious project configurations which allowed me to focus on the task at hand, instead of spending a lot of time configuring my project. Spring also provides a embedded HTTP server, tomcat. Another big advantage of Spring is that it easily integrates with Maven and Vaadin.
+### Spring-boot:
+Spring-boot was used to reduce development, testing and integration time. Spring-boot provides most of the boilerplate code and tedious project configurations which allowed me to focus on the task at hand, instead of spending a lot of time configuring my project. Spring also provides a embedded HTTP server, tomcat. Another big advantage of Spring is that it easily integrates with Maven and Vaadin.
     <br><br>
-* **Maven**: <br><br>
-    Maven was used as a project management tool, to simplify dependency management, testing my application and creating the necessary JAR files 
-    <br><br>
-    **Alternative**: Gradle
-    <br><br>
-* **Vaadin**: <br><br>
-    Vaadin was used as a web-application framework that allowed me to easily create beautiful UI components, written in java code, runs on the JVM and rendered in HTML. Vaadin also automates all communication between the browser and the server, which saves a lot of boilerplate code.
-    <br><br>
-    **Alternative**: Blade
-    <br><br>
+### Maven:
+Maven was used as a project management tool, to simplify dependency management, testing my application and creating the necessary JAR files 
+<br><br>
+**Alternative**: Gradle
+<br><br>
+### Vaadin:
+Vaadin was used as a web-application framework that allowed me to easily create beautiful UI components, written in java code, runs on the JVM and rendered in HTML. Vaadin also automates all communication between the browser and the server, which saves a lot of boilerplate code.
+<br><br>
+**Alternative**: Blade
+<br><br>
 ## High level project design
-* Design Project structure:
-    * Kalaha Board Objects - Lower level board objects
-    * Kalaha Board Service - Binds UI components with actual board objects
-    * Kalaha Board User Interface - Interface that allows a game of kalaha to be played
-    * Kalaha Board Utils - Any utility classes
-    * Kalaha Web application - Deploys the UI to web endpoint <br><br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/high-level-design.png)
+### Design Project structure:
+* Kalaha Board Objects - Lower level board objects
+* Kalaha Board Service - Binds UI components with actual board objects
+* Kalaha Board User Interface - Interface that allows a game of kalaha to be played
+* Kalaha Board Utils - Any utility classes
+* Kalaha Web application - Deploys the UI to web endpoint <br><br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/high-level-design.png)
 
-* **Board Objects design**
-    * Define the various board components:
-        * Board
-        * Pit
-        * Kalaha
-        * Player
-    * Define object relationships <br><br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/object-relationship.png)
+### Board Objects design
+* Define the various board components:
+    * Board
+    * Pit
+    * Kalaha
+    * Player
+* Define object relationships <br><br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/object-relationship.png)
     
-* **UI Object design** <br>
-    *To keep the UI classes clean and modular the UI was split into custom UI components. Each custom component was created using the builder design pattern: Creating complex objects consisting out of simple UI objects using a step-by-step approach* <br><br>
-    **Custom Components**:
-    * Logo Panel
-    * Board Panel
-    * Player Registration Popup Window
-    * Settings Panel <br><br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/UI-layout.png)
+### UI Object design 
+*To keep the UI classes clean and modular the UI was split into custom UI components. Each custom component was created using the builder design pattern: Creating complex objects consisting out of simple UI objects using a step-by-step approach* <br><br>
+**Custom Components**:
+* Logo Panel
+* Board Panel
+* Player Registration Popup Window
+* Settings Panel <br><br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/UI-layout.png)
 
 # Implementation
 *The purpose of this section is to give a bit of insight into the development process of the Kalaha project* <br><br>
