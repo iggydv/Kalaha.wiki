@@ -21,7 +21,7 @@
     * Design Project structure:
         * Board Objects
         * Service - Binds UI components with actual board objects
-        * UI - Interface that allows a game to be played
+        * User Interface - Interface that allows a game to be played
         * Utils - Any utility classes
         * Web - Deploy UI to web endpoint <br><br> ![](https://github.com/iggydv/Kalaha/blob/master/screenshots/high-level-design.png)
 
