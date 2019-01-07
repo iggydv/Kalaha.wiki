@@ -419,7 +419,7 @@ This REST API consists of a single REST endpoint, that reads from the help.txt f
     ```
     /**
      * @param inputStream to be converted to string
-     * @return String representation of the @{@link InputStream}
+     * @return String representation of the InputStream
      * @throws IOException
      */
     ```
