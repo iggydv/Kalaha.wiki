@@ -80,7 +80,7 @@ Github was used as an online repository, providing safe storage and version cont
     * **Test Driven Development** *(TDD)* was used to define object functionality & relationships
     * Defined all unit tests
     * All tests failed on first execution as expected
-    * Implemented functions within 
+    * Implemented functions within each class
     * All tests passed successfully
 * Implemented `kalaha-ui` components
     * Using the builder pattern components were created with a step-by-step approach:<br> **init**, **layout**, **setClickerListeners**, **createComponent***
