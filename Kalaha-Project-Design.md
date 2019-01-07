@@ -1,5 +1,3 @@
-# Kalaha Project Design
-
 ## Planning & Design
 *Used 2 days to plan and design the project*
 
