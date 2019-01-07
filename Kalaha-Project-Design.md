@@ -1,5 +1,5 @@
 # Planning & Design
-*The purpose of this section is to give a bit of insight into the design process that was followed, to plan the structural design and execution of the Kalaha project* <br><br>
+*The purpose of this section is to give a bit of insight into the design process that was followed to plan the structural design and execution of the Kalaha project* <br><br>
 <sup>Time-to-completion: 2 days</sup>
 
 ## Choosing frameworks
@@ -45,7 +45,7 @@ Vaadin was used as a web-application framework that allowed me to easily create 
 <sup>Time-to-completion: 7 days</sup>
 
 ## Implemtation steps
-* Set up **Git** repositry <br>
+* Set up **Git** repository <br>
 Github was used as an online repository, providing safe storage and version control for this project
 * Defined skeleton project structure
     * Create Maven project with all the necessary dependencies: *Spring*, *Vaadin*
@@ -499,7 +499,7 @@ Board UI component
 * `createNotification()`
     ```
     /**
-    * Creates a Notification on the UI, indicating that the resebutton needs to be clicked
+    * Creates a Notification on the UI, indicating that the reset button needs to be clicked
     * to reset the game.
     */
     ```
